@@ -1,0 +1,6 @@
+{
+  "name": "DCAuction - Sàn Đấu Giá Tài Sản Cao Cấp",
+  "description": "Nền tảng đấu giá tài sản thời gian thực cao cấp - Đăng ký truy cập sớm cho các tài sản giới hạn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sora:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&family=Syncopate:wght@400;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Orbitron", sans-serif;
+  --font-syncopate: "Syncopate", sans-serif;
+  --font-sora: "Sora", sans-serif;
+  --font-grotesk: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom palette matching reference photo with luxury, non-saturated colors */
+  --color-gold-400: #ffd276;
+  --color-gold-500: #d4af37;
+  --color-gold-600: #b8860b;
+  --color-gold-deep: #7c5c0a;
+  --color-cyber-blue: #0066ff;
+  --color-cyber-cyan: #00f2fe;
+}
+
+@utility text-glow-gold {
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.45), 0 0 20px rgba(212, 175, 55, 0.2);
+}
+
+@utility text-glow-orange {
+  text-shadow: 0 0 10px rgba(249, 115, 22, 0.5), 0 0 20px rgba(249, 115, 22, 0.2);
+}
+
+@utility text-glow-blue {
+  text-shadow: 0 0 10px rgba(0, 114, 255, 0.5), 0 0 20px rgba(0, 114, 255, 0.2);
+}
+
+@utility box-glow-gold {
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.25), inset 0 0 15px rgba(212, 175, 55, 0.05);
+}
+
+@utility box-glow-orange {
+  box-shadow: 0 0 15px rgba(249, 115, 22, 0.25), inset 0 0 15px rgba(249, 115, 22, 0.05);
+}
+
+@utility box-glow-blue {
+  box-shadow: 0 0 15px rgba(0, 114, 255, 0.25), inset 0 0 15px rgba(0, 114, 255, 0.05);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@utility animate-float {
+  animation: float 6s ease-in-out infinite;
+}
